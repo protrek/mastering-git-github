@@ -1,0 +1,10 @@
+# .gitignore
+# to register that do not manage file on git 
+
+# logs
+logs
+# .log
+npm-debug.log*
+
+#Dependency directories
+node_modules/
